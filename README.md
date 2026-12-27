@@ -40,6 +40,36 @@ The following screenshots are from the original academic project and are include
 
 ![Employee interface](screenshots/employee-home.png)
 
+### More screens
+
+#### Login
+
+![Login](screenshots/login.png)
+
+#### Employee list
+
+![Employee list](screenshots/admin-employee-list.png)
+
+#### Add employee
+
+![Add employee](screenshots/admin-add-employee.png)
+
+#### Project list
+
+![Project list](screenshots/admin-project-list.png)
+
+#### Add project
+
+![Add project](screenshots/admin-add-project.png)
+
+#### Department list (contact details blurred)
+
+![Department list (contact details blurred)](screenshots/admin-department-list.png)
+
+#### Sign out
+
+![Sign out](screenshots/sign-out.png)
+
 ## Technology stack
 
 The project report identifies the following technologies and tools:
@@ -61,12 +91,13 @@ This was a three-person group project completed as part of my B.Tech studies. I 
 - [Project presentation](presentations/Bug-Tracking-System.pptx)
 - [Project report (selected excerpt)](docs/project-report-excerpt.pdf)
 - [Project screenshots](screenshots/)
+- [Code excerpt: login page](code-excerpt/)
 
 ## Documentation and project status
 
 See [docs/project-overview.md](docs/project-overview.md) for a fuller description of the modules, design material, historical technology stack, and limitations.
 
-This is a **historical academic project**, not a currently maintained production application. The available material is an academic report; a complete, independently buildable source-code project has not been verified. No claim is made that the application can currently be built or deployed from this repository.
+This is a **historical academic project**, not a currently maintained production application. Only an excerpt of the source code (the login page markup) survives; there is no complete, buildable project. No claim is made that the application can currently be built or deployed from this repository.
 
 ## Note
 

@@ -51,6 +51,6 @@ This was a collaborative project completed by a team of three. I led the group a
 ## Scope and limitations of this repository
 
 - This is a historical academic project, not a currently maintained production system.
-- The available material is an academic report. A complete, independently buildable source-code project has not been verified.
+- Only an excerpt of the source code (the [login page markup](../code-excerpt/)) survives; there is no complete, buildable project.
 - The report describes the intended functionality and historical technology stack; it does not establish that the application runs on current platforms.
 - The original report includes legacy design and security assumptions. It should be read in its historical context rather than treated as current security guidance.
