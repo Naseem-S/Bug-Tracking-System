@@ -32,19 +32,15 @@ The system was designed to provide a central place for employees across departme
 
 The following screenshots are from the original academic project and are included as historical documentation.
 
-### Administrator interface
+### Administrator
 
-![Administrator interface](screenshots/admin-dashboard.png)
+#### Administrator login
 
-### Employee interface
+![Administrator login](screenshots/admin-login.png)
 
-![Employee interface](screenshots/employee-home.png)
+#### Home page
 
-### More screens
-
-#### Login
-
-![Login](screenshots/login.png)
+![Home page](screenshots/admin-dashboard.png)
 
 #### Employee list
 
@@ -66,9 +62,23 @@ The following screenshots are from the original academic project and are include
 
 ![Department list (contact details blurred)](screenshots/admin-department-list.png)
 
-#### Sign out
+#### Administrator sign out
 
-![Sign out](screenshots/sign-out.png)
+![Administrator sign out](screenshots/admin-sign-out.png)
+
+### Employee
+
+#### Employee login
+
+![Employee login](screenshots/employee-login.png)
+
+#### Employee home page
+
+![Employee home page](screenshots/employee-home.png)
+
+#### Employee sign out
+
+![Employee sign out](screenshots/employee-sign-out.png)
 
 ## Technology stack
 
